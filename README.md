@@ -31,7 +31,7 @@ A simple Chrome extension that removes YouTube Shorts from the home page and sid
 - `popup.html` - Popup interface
 - `popup.js` - Popup functionality
 - `content.js` - Content script that removes Shorts elements
-- `icon16.png`, `icon48.png`, `icon128.png` - Extension icons (replace with actual PNG files)
+- `icon16.png`, `icon48.png`, `icon128.png` - Extension icons
 
 ## How it works
 
